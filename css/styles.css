@@ -1,0 +1,66 @@
+
+/* =========================
+   NAVIGATION BAR
+========================== */
+
+.custom-navbar {
+    background-color: #0b0d12;
+    border-bottom: 1px solid #292d35;
+    padding: 15px 0;
+}
+
+.custom-navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand-logo {
+    color: #1685ff;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.custom-nav-links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.custom-navbar .nav-link {
+    color: #ffffff;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #1685ff;
+}
+
+.resume-button {
+    background-color: #1685ff;
+    border-color: #1685ff;
+    font-weight: 600;
+}
+
+
+/* =========================
+   MOBILE NAVIGATION
+========================== */
+
+@media (max-width: 575px) {
+
+    .custom-navbar .container {
+        justify-content: center;
+    }
+
+    .custom-nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+
+}

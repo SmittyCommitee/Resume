@@ -64,3 +64,109 @@
     }
 
 }
+
+
+/* =========================
+   HERO SECTION
+========================== */
+
+.hero-section {
+    background: linear-gradient(120deg, #0b0d12, #202733);
+    color: #ffffff;
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+/* Introduction */
+
+.hero-content {
+    padding: 30px 15px;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.hero-content h2 {
+    color: #1685ff;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 700;
+}
+
+.hero-divider {
+    background-color: #1685ff;
+    width: 65px;
+    height: 5px;
+    margin: 25px 0;
+}
+
+.hero-content p {
+    color: #e0e0e0;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-buttons .btn {
+    padding: 12px 24px;
+    font-weight: 600;
+}
+
+/* Profile Image */
+
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 400px;
+    height: 450px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 991px) {
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-divider {
+        margin: 25px auto;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+}
+

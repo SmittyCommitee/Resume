@@ -249,3 +249,90 @@
     line-height: 1.6;
 }
 
+
+/* =========================
+   PROJECTS SECTION
+========================== */
+
+.projects-section {
+    background-color: #f0f2f5;
+    padding: 80px 0;
+}
+
+
+/* =========================
+   PROJECT CARDS
+========================== */
+
+.project-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Project Images */
+
+.project-image {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+
+/* Project Information */
+
+.project-card .card-body {
+    padding: 25px;
+}
+
+.project-category {
+    color: #1685ff;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.project-card .card-title {
+    color: #0b0d12;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.project-card .card-text {
+    color: #555555;
+    line-height: 1.7;
+}
+
+.project-learning {
+    color: #444444;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+
+/* Project Buttons */
+
+.project-button {
+    background-color: #1685ff;
+    border-color: #1685ff;
+    font-weight: 600;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+.project-button:hover {
+    background-color: #0066d6;
+    border-color: #0066d6;
+}

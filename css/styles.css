@@ -336,3 +336,91 @@
     background-color: #0066d6;
     border-color: #0066d6;
 }
+
+
+/* =========================
+   CONTACT SECTION
+========================== */
+
+.contact-section {
+    background-color: #0b0d12;
+    color: #ffffff;
+    padding: 85px 0;
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.contact-divider {
+    background-color: #1685ff;
+    width: 65px;
+    height: 5px;
+    margin: 20px auto;
+}
+
+.contact-intro {
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    line-height: 1.8;
+}
+
+.contact-message {
+    color: #aaaaaa;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   CONTACT INFORMATION
+========================== */
+
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    margin: 45px 0;
+}
+
+.contact-item {
+    min-width: 180px;
+}
+
+.contact-item h3 {
+    color: #1685ff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.contact-item a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: #1685ff;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   CONTACT BUTTON
+========================== */
+
+.contact-button {
+    background-color: #1685ff;
+    border-color: #1685ff;
+    padding: 13px 30px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.contact-button:hover {
+    background-color: #0066d6;
+    border-color: #0066d6;
+}
